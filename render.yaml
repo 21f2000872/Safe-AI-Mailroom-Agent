@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: safe-ai-mailroom-agent
+    runtime: docker
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: STATE_DB_PATH
+        value: /var/data/mailroom-agent.sqlite
+      - key: AI_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: AI_MODEL
+        value: llama-3.3-70b-versatile
+      - key: AI_BATCH_SIZE
+        value: "16"
+      - key: AI_CONCURRENCY
+        value: "4"

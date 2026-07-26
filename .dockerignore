@@ -1,0 +1,8 @@
+mailroom-agent.sqlite
+mailroom-agent.sqlite-shm
+mailroom-agent.sqlite-wal
+node_modules
+.git
+.gitignore
+.env
+safe-ai-mailroom-agent.zip

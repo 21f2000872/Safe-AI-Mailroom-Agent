@@ -1,0 +1,15 @@
+{
+  "name": "safe-ai-mailroom-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Safe propose/commit AI mailroom agent with Ed25519 receipt verification.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
